@@ -2,8 +2,8 @@
 // The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
-let version = "1-5-61"
-let shieldfraud_checksum = "54ec55d2024ac62b88573038100e0832f7753adf2011f548e7d4c5d7ee54cf67"
+let version = "2-2-0"
+let shieldfraud_checksum = "c1930f7f0ffc1091e153d76c54c5bd80814ee768968d9c4cf1a42b083e08f59b"
 
 let package = Package(
     name: "shieldfraud-spm",
